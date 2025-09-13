@@ -1,0 +1,65 @@
+/* تنسيقات خاصة بصفحة اللغات */
+
+body {
+    background: #f0f8ff;
+    font-family: Arial, sans-serif;
+    margin: 0;
+  }
+  
+  header {
+    background: #0d47a1;
+    color: white;
+    padding: 20px;
+    text-align: center;
+  }
+  
+  header nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-left: 15px;
+  }
+  
+  .courses {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 30px;
+  }
+  
+  .course-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.1);
+    text-align: center;
+    transition: transform 0.2s;
+  }
+  
+  .course-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .course-card h2 {
+    color: #0d47a1;
+    margin-bottom: 10px;
+  }
+  
+  .course-card p {
+    margin-bottom: 15px;
+    color: #333;
+  }
+  
+  .course-card button {
+    background: #0d47a1;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  
+  .course-card button:hover {
+    background: #08306b;
+  }
+  

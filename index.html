@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="#home">MyPortfolio</a>
+      <div class="links">
+        <a href="#home">Home</a>
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <h1>Learn Languages Easily</h1>
+      <p>frontend portfolio demo for a language learning theme</p>
+      <a href="#projects" class="btn">see projects</a>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Languages Website</h3>
+          <p>educational site with courses cards and a contact form</p>
+          <a class="btn ghost" href="languages.html">open</a>
+        </article>
+        <article class="card">
+          <h3>Todo App</h3>
+          <p>simple javascript app for tasks</p>
+          <a class="btn ghost" href="todo.html">open</a>
+        </article>
+        <article class="card">
+          <h3>Landing Page</h3>
+          <p>clean marketing landing template</p>
+          <a class="btn ghost" href="landing.html">open</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>
+        frontend developer focusing on clean html css and vanilla javascript
+        this portfolio groups small projects to show core skills
+      </p>
+      <ul class="chips">
+        <li>semantic html</li>
+        <li>css grid</li>
+        <li>accessibility basics</li>
+        <li>form validation</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <form class="contact-form" onsubmit="return handleSubmit(event)">
+        <label>
+          name
+          <input type="text" name="name" required />
+        </label>
+        <label>
+          email
+          <input type="email" name="email" required />
+        </label>
+        <label>
+          message
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+        <button class="btn" type="submit">send</button>
+      </form>
+    </section>
+  </main>
+
+  <button id="topBtn" aria-label="back to top">↑</button>
+
+  <footer class="site-footer">
+    <small>© 2025 my portfolio</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
